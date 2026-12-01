@@ -371,3 +371,4 @@ L["unreachable"] = true
 L["Name What I Bump Into"] = true
 L["wall"] = true
 L["wall of %s"] = true
+L["Coordinates %s, %s"] = true
