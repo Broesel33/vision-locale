@@ -397,3 +397,15 @@ L["The world is about to refresh"] = true
 L["The world can refresh at any time"] = true
 L["The world refreshes in %d seconds"] = true
 L["The world refreshes in %d minutes"] = true
+-- Guild bank (WoW: Forever)
+L["Guild Bank"] = true
+L["Tab"] = true
+L["Log"] = true
+L["Money Log"] = true
+L["Tab Info"] = true
+L["Tab Name"] = true
+L["Guild Bank Money"] = true
+L["Deposit to Guild Bank"] = true
+-- Group finder results (hover lines)
+L["Delisted"] = true
+L["Defeated Boss"] = true
