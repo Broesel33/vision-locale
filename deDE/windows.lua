@@ -405,6 +405,8 @@ L["Tab Info"] = "Fach-Info"
 L["Tab Name"] = "Fachname"
 L["Guild Bank Money"] = "Gildenbank-Guthaben"
 L["Deposit to Guild Bank"] = "In die Gildenbank einlagern"
+-- Only said when the game's own text for the purchase is missing
+L["Buy Tab"] = "Fach kaufen"
 -- Group finder results (hover lines)
 L["Delisted"] = "Aus der Liste entfernt"
 L["Defeated Boss"] = "Besiegter Boss"

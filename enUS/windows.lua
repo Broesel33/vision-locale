@@ -406,6 +406,8 @@ L["Tab Info"] = true
 L["Tab Name"] = true
 L["Guild Bank Money"] = true
 L["Deposit to Guild Bank"] = true
+-- Only said when the game's own text for the purchase is missing
+L["Buy Tab"] = true
 -- Group finder results (hover lines)
 L["Delisted"] = true
 L["Defeated Boss"] = true

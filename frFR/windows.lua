@@ -398,3 +398,17 @@ L["The world is about to refresh"] = "Le monde va être actualisé"
 L["The world can refresh at any time"] = "Le monde peut être actualisé à tout moment"
 L["The world refreshes in %d seconds"] = "Le monde sera actualisé dans %d secondes"
 L["The world refreshes in %d minutes"] = "Le monde sera actualisé dans %d minutes"
+-- Guild bank (WoW: Forever)
+L["Guild Bank"] = "Banque de guilde"
+L["Tab"] = "Onglet"
+L["Log"] = "Journal"
+L["Money Log"] = "Journal monétaire"
+L["Tab Info"] = "Infos de l'onglet"
+L["Tab Name"] = "Nom de l'onglet"
+L["Guild Bank Money"] = "Argent de la banque de guilde"
+L["Deposit to Guild Bank"] = "Déposer dans la banque de guilde"
+-- Only said when the game's own text for the purchase is missing
+L["Buy Tab"] = "Acheter un onglet"
+-- Group finder results (hover lines)
+L["Delisted"] = "Retiré de la liste"
+L["Defeated Boss"] = "Boss vaincu"
