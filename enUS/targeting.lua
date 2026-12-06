@@ -20,7 +20,6 @@ L["Soft Target Enemy"] = true
 L["Soft Target Friend"] = true
 L["Soft Target Interact"] = true
 L["Target in Combat Sound"] = true
-L["No Aggro Sound"] = true
 L["Soft Target Enemy Arc"] = true
 L["Soft Target Enemy Range"] = true
 L["Soft Target Friend Arc"] = true
